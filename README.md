@@ -1,6 +1,7 @@
 The game features platforming mechanics, movement, jumping, and puzzles that require players to switch between different levels and make uses of dashes and double jumps.
 
 About the Game
+
 This game was made by two teens using Pygame for the very first time!
 
 We took inspiration from games like Split Fiction and Celeste, especially their platforming and gameplay ideas.
